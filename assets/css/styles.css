@@ -1,0 +1,36 @@
+﻿:root {
+  --ink: #1f1d1a;
+  --accent: #d97706;
+  --bg: #f5f2ec;
+}
+
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background: linear-gradient(180deg, #fffaf3 0%, #f7f2e9 100%);
+  color: var(--ink);
+}
+
+.navbar-brand {
+  letter-spacing: 0.08em;
+}
+
+#productos .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#productos .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+}
+
+.btn-outline-dark {
+  border-width: 2px;
+}
+
+footer a {
+  color: var(--accent);
+}
+
+footer a:hover {
+  color: #b45309;
+}

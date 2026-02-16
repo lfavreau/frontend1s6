@@ -1,0 +1,46 @@
+﻿{
+  "products": [
+    {
+      "id": 1,
+      "name": "Audífonos Inalámbricos",
+      "price": 24990,
+      "category": "Tecnología",
+      "image": "assets/img/producto_1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Lámpara de Escritorio",
+      "price": 15990,
+      "category": "Hogar",
+      "image": "assets/img/producto_2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Mochila Urbana",
+      "price": 32990,
+      "category": "Tecnología",
+      "image": "assets/img/producto_3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Set de Cocina",
+      "price": 41990,
+      "category": "Hogar",
+      "image": "assets/img/producto_4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Smartwatch Deportivo",
+      "price": 49990,
+      "category": "Tecnología",
+      "image": "assets/img/producto_5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Organizador de Escritorio",
+      "price": 9990,
+      "category": "Hogar",
+      "image": "assets/img/producto_6.jpg"
+    }
+  ]
+}
